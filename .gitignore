@@ -1,0 +1,11 @@
+# 过程文件，不进开源仓
+audits/
+AGENTS.md
+space.json
+.harness/
+.space-build/
+.space-build-cloudflare/
+.space-build-cvm/
+*.keystore
+.env
+.env.*
